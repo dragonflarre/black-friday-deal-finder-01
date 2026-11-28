@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHunt — Black Friday 2026 Deal Finder</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="hero">
+  <h1>DealHunt <span>Black Friday 2026</span></h1>
+  <p>36 real Black Friday and Cyber Monday deals, each checked at its store on 28 November 2026. Search, filter and sort — the biggest genuine cuts come first.</p>
+  <p class="dates">Black Friday 27 Nov &middot; Cyber Monday 30 Nov 2026 &middot; Prices checked 28 Nov 2026, 07:30 WIB</p>
+</header>
+<div class="controls">
+  <input id="search" type="search" placeholder="Search a product, store or brand…" aria-label="Search deals">
+  <select id="category" aria-label="Filter by category"><option value="All">All categories</option></select>
+  <select id="store" aria-label="Filter by store"><option value="All">All stores</option></select>
+  <select id="min-discount" aria-label="Filter by minimum discount">
+    <option value="">Any discount</option>
+    <option value="20">20% off or more</option>
+    <option value="30">30% off or more</option>
+    <option value="50">50% off or more</option>
+  </select>
+  <select id="sort" aria-label="Sort deals">
+    <option value="discount">Biggest discount first</option>
+    <option value="save-most">Most dollars saved</option>
+    <option value="price-low">Lowest price first</option>
+    <option value="price-high">Highest price first</option>
+  </select>
+  <label><input id="true-only" type="checkbox"> True deals only (50%+ off)</label>
+</div>
+<p class="stats" id="stats"></p>
+<main class="grid" id="deal-grid"></main>
+<section class="method">
+  <h2>How these deals were checked</h2>
+  <p>Every price on this page was read on 28 November 2026 from a store listing or from a deals roundup that names the store and the price — MacRumors, 9to5Toys, 9to5Mac, CNN Underscored, TradingView / Benzinga, Home Automation Weekly, Yahoo Shopping, Dealizard and FlashDealFeed. Each card names its source. The verdict is honest: a cut of 50% or more is a true deal, 30–49% is strong, 20–29% is solid, and under 20% is a routine sale — including the Nintendo Switch 2 bundle, which is rarely discounted at all. Prices move during Black Friday week, so confirm the price on the store page before you buy.</p>
+</section>
+<footer>DealHunt is an independent deal finder. Store names belong to their owners. Prices in US dollars, as listed by the stores.</footer>
+</body>
+</html>
